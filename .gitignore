@@ -1,0 +1,85 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# React Native / Metro
+.metro-cache/
+*.log
+
+# Build outputs
+android/build/
+android/app/build/
+ios/build/
+
+# Native files (optional: keep if you eject and customize)
+# Uncomment if you DON'T want to track native folders
+# android/
+# ios/
+
+# Xcode
+ios/*.xcworkspace
+ios/Pods/
+ios/DerivedData/
+*.xcuserstate
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+*.keystore
+*.jks
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Supabase
+.supabase/
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+
+# Expo config secrets
+app.config.js
+app.config.ts
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.lock
+
+# Optional: lockfiles (choose based on your team)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/study/dev/vibecoding/ott-playground/**)",
+      "Read(//d/study/dev/vibecoding/.claude/**)",
+      "Bash(npx create-expo-app@latest . --template tabs)",
+      "Bash(npx create-expo-app@latest . --template tabs --yes)",
+      "Bash(npx create-expo-app@latest hussle_app --template tabs)",
+      "Bash(cp -r hussle_app/app .)",
+      "Bash(cp -r hussle_app/assets .)",
+      "Bash(cp -r hussle_app/components .)",
+      "Bash(cp -r hussle_app/constants .)",
+      "Bash(cp -r hussle_app/node_modules .)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx supabase *)"
+    ]
+  }
+}
